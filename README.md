@@ -1,8 +1,8 @@
 ï»¿# Laya & Jev ê¢â¬â decisêÂµes estruturadas na prêÂ¡tica
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -36,6 +36,6 @@ VersêÂ£o: v1.1.0. Imagens fornecidas pelo usuêÂ¡rio; nêÂ£o sê�
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
