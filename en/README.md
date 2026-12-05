@@ -2,7 +2,7 @@
 
 ARCKHÉ course in **v2 format**, in a separate repository from the executable project.
 
-**[Open course](https://linnoff88-dev.github.io/arckhe-laya-curso/arckhe-/)** · **[Practical project](https://github.com/linnoff88-dev/laya)** · **[Guide](https://linnoff88-dev.github.io/arckhe-laya-curso/guia/)**
+**[Open course](https://linnoff88-dev.github.io/arckhe-laya-curso/)** · **[Practical project](https://github.com/linnoff88-dev/arckhe-laya)** · **[Guide](https://linnoff88-dev.github.io/arckhe-laya-curso/)**
 
 4 tracks, 8 modules, 48 topics with exercises and explained answers. Foundations, installation, Router and tokens, triage in Portuguese, integration with agents, evaluation, and specialization. Sources and caveats in `fontes.html`.
 

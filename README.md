@@ -4,7 +4,7 @@
 
 Curso ARCKHÉ AI no **formato v2**, em repositório separado do projeto executável.
 
-**[Abrir curso](https://linnoff88-dev.github.io/arckhe-laya-curso/)** · **[Projeto prático](https://github.com/linnoff88-dev/laya)** · **[Guia](https://linnoff88-dev.github.io/arckhe-laya-curso/guia/)**
+**[Abrir curso](https://linnoff88-dev.github.io/arckhe-laya-curso/)** · **[Projeto prático](https://github.com/linnoff88-dev/arckhe-laya)** · **[Guia](https://linnoff88-dev.github.io/arckhe-laya-curso/)**
 
 4 trilhas, 8 módulos, 48 tópicos com exercícios e respostas comentadas. Fundamentos, instalação, Router e tokens, triagem em português, integração com agentes, avaliação e especialização. Fontes e ressalvas em `fontes.html`.
 
